@@ -1,0 +1,6 @@
+{
+  "name": "DOGEK CMS",
+  "description": "Sistema modular y multicliente de administración de contenido para negocios, con vista previa en tiempo real, gestión comercial y provisionamiento automático de Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
